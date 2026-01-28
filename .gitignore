@@ -1,0 +1,15 @@
+# Godot 4 specific ignores
+.godot/
+*.translation
+
+# Export builds
+export/
+builds/
+
+# Import cache
+*.import
+
+# Mono/C# (jika suatu saat pakai)
+.mono/
+*.sln
+*.csproj
